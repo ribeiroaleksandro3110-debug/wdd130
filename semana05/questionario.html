@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Questionário sobre HTML e CSS</title>
+    <link rel="stylesheet" href="estilos/questionario.css">
+</head>
+
+<body>
+    <main>
+        <form>
+            <h1>Questionário sobre HTML e CSS</h1>
+
+            <fieldset>
+                <legend>1. Identificação da página</legend>
+                <label for="q1">Qual elemento HTML usamos para criar o título principal de uma página?</label>
+                <input type="text" id="q1" name="q1" placeholder="Ex.: h1" required>
+            </fieldset>
+
+            <fieldset>
+                <legend>2. Estrutura semântica</legend>
+                <label for="q2">Explique o que o elemento &lt;main&gt; representa em uma página HTML.</label>
+                <textarea id="q2" name="q2" rows="5"
+                    placeholder="Escreva sua resposta curta aqui..." required></textarea>
+            </fieldset>
+
+            <fieldset>
+                <legend>3. Seletores CSS</legend>
+                <label for="q3">Qual seletor CSS é usado para selecionar elementos por classe?</label>
+                <select id="q3" name="q3" required>
+                    <option value="" selected disabled>Escolha uma...</option>
+                    <option value="id">Seletor de ID: #nome</option>
+                    <option value="class">Seletor de classe: .nome</option>
+                    <option value="element">Seletor de elemento: p</option>
+                </select>
+            </fieldset>
+
+            <fieldset>
+                <legend>4. Formatação de texto</legend>
+                <label for="q4">Quantos níveis de títulos HTML existem, do &lt;h1&gt; ao &lt;h6&gt;?</label>
+                <input type="number" id="q4" name="q4" min="1" max="10" step="1" required>
+            </fieldset>
+
+            <fieldset>
+                <legend>5. Espaçamento</legend>
+                <label for="nivel-padding">
+                    Em uma escala de 1 a 5, quanto você compreende a propriedade <code>padding</code>?
+                </label>
+                <input type="range" id="nivel-padding" name="nivel-padding" min="1" max="5" value="3">
+            </fieldset>
+
+            <fieldset>
+                <legend>Informações do participante</legend>
+                <label for="nome-participante">Nome:</label>
+                <input type="text" id="nome-participante" name="nome-participante" required>
+
+                <label for="email-participante">E-mail:</label>
+                <input type="email" id="email-participante" name="email-participante" required>
+            </fieldset>
+
+            <button type="submit">Enviar Questionário</button>
+        </form>
+    </main>
+</body>
+
+</html>
