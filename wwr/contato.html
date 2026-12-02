@@ -55,7 +55,6 @@
                   title="Mapa da Passagem Bom Sossego, Sacramenta, Belém"
                   width="600"
                   height="450"
-                  style="border: 0;"
                   allowfullscreen
                   loading="lazy"
                   referrerpolicy="strict-origin-when-cross-origin">
@@ -93,15 +92,18 @@
                 <fieldset>
                     <legend>Finalidade da mensagem</legend>
                     <label>
-                        <input type="radio" name="finalidade" value="consulta-geral" required>
+                        <input type="radio" id="finalidade-consulta-geral" name="finalidade"
+                          value="consulta-geral" required>
                         Consulta Geral
                     </label>
                     <label>
-                        <input type="radio" name="finalidade" value="pergunta-reserva">
+                        <input type="radio" id="finalidade-pergunta-reserva" name="finalidade"
+                          value="pergunta-reserva">
                         Pergunta sobre Reserva
                     </label>
                     <label>
-                        <input type="radio" name="finalidade" value="orcamento">
+                        <input type="radio" id="finalidade-orcamento" name="finalidade"
+                          value="orcamento">
                         Orçamento
                     </label>
                 </fieldset>
@@ -110,7 +112,7 @@
                 <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
 
                 <label class="newsletter-label">
-                    <input type="checkbox" name="newsletter" value="sim">
+                    <input type="checkbox" id="newsletter" name="newsletter" value="sim">
                     Quero receber a newsletter mensal
                 </label>
 
