@@ -9,7 +9,7 @@
     --cor-primaria: #173f2f;
     --cor-secundaria: #fff1d6;
     --cor-destaque1: #17324d;
-    --cor-destaque2: #e9c46a;
+    --cor-destaque2: #ffd978;
 
     --fonte-titulo: "Times New Roman", "Georgia", serif;
     --fonte-body: Arial, Helvetica, sans-serif;
@@ -295,13 +295,9 @@ footer {
 }
 
 .contato-informacoes {
-    margin: 30px 16px;
+    margin: 0 16px 30px;
     line-height: 1.1;
     text-align: center;
-}
-
-.contato-informacoes h2 {
-    color: var(--cor-primaria);
 }
 
 .contato-informacoes address {
