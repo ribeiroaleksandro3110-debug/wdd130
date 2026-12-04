@@ -22,32 +22,26 @@
         </nav>
     </header>
     <main class="contato-page">
-        <h1>Fale Conosco</h1>
-        <p class="contato-intro">
-            Estamos prontos para ajudar você a planejar sua próxima aventura. Entre em contato
-            pelos canais abaixo ou venha nos visitar.
-        </p>
+        <section class="contato-informacoes" aria-labelledby="informacoes-titulo">
+            <h2 id="informacoes-titulo">Informações da empresa</h2>
+            <address>
+                <p>
+                    <strong>Endereço:</strong><br>
+                    Passagem Bom Sossego, s/n – Sacramenta<br>
+                    Belém – PA, Brasil
+                </p>
+                <p>
+                    <strong>Telefone:</strong><br>
+                    <a href="tel:+5591912345678">(91) 91234-5678</a>
+                </p>
+                <p>
+                    <strong>E-mail:</strong><br>
+                    <a href="mailto:aleksadventuresrafting@gmail.com">aleksadventuresrafting@gmail.com</a>
+                </p>
+            </address>
+        </section>
 
-        <section class="contato-conteudo" aria-label="Informações de contato">
-            <div class="contato-informacoes">
-                <h2>Informações da empresa</h2>
-                <address>
-                    <p>
-                        <strong>Endereço:</strong><br>
-                        Passagem Bom Sossego, s/n – Sacramenta<br>
-                        Belém – PA, Brasil
-                    </p>
-                    <p>
-                        <strong>Telefone:</strong><br>
-                        <a href="tel:+5591912345678">(91) 91234-5678</a>
-                    </p>
-                    <p>
-                        <strong>E-mail:</strong><br>
-                        <a href="mailto:aleksadventuresrafting@gmail.com">aleksadventuresrafting@gmail.com</a>
-                    </p>
-                </address>
-            </div>
-
+        <section class="contato-conteudo" aria-label="Localização e mensagem">
             <div class="contato-mapa">
                 <h2>Onde estamos</h2>
                 <iframe
@@ -60,6 +54,46 @@
                   referrerpolicy="strict-origin-when-cross-origin">
                 </iframe>
             </div>
+
+            <section class="formulario-contato" aria-labelledby="formulario-titulo">
+                <h2 id="formulario-titulo">Envie uma mensagem</h2>
+                <form method="post">
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" name="nome" autocomplete="name" required>
+
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+
+                    <fieldset>
+                        <legend>Propósito da Mensagem</legend>
+                        <label for="finalidade-consulta-geral">
+                            <input type="radio" id="finalidade-consulta-geral" name="finalidade"
+                              value="duvida-geral" required>
+                            Dúvida Geral
+                        </label>
+                        <label for="finalidade-pergunta-reserva">
+                            <input type="radio" id="finalidade-pergunta-reserva" name="finalidade"
+                              value="pergunta-reserva">
+                            Pergunta sobre Reserva
+                        </label>
+                        <label for="finalidade-orcamento">
+                            <input type="radio" id="finalidade-orcamento" name="finalidade"
+                              value="sugestao">
+                            Sugestão
+                        </label>
+                    </fieldset>
+
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+
+                    <label class="newsletter-label" for="newsletter">
+                        <input type="checkbox" id="newsletter" name="newsletter" value="sim">
+                        Por favor, me inscreva na newsletter mensal
+                    </label>
+
+                    <button type="submit">Entrar em Contato!</button>
+                </form>
+            </section>
         </section>
 
         <section class="equipe-contato" aria-labelledby="equipe-titulo">
@@ -80,45 +114,6 @@
             </div>
         </section>
 
-        <section class="formulario-contato" aria-labelledby="formulario-titulo">
-            <h2 id="formulario-titulo">Envie uma mensagem</h2>
-            <form method="post">
-                <label for="nome">Nome</label>
-                <input type="text" id="nome" name="nome" autocomplete="name" required>
-
-                <label for="email">Endereço de e-mail</label>
-                <input type="email" id="email" name="email" autocomplete="email" required>
-
-                <fieldset>
-                    <legend>Finalidade da mensagem</legend>
-                    <label for="finalidade-consulta-geral">
-                        <input type="radio" id="finalidade-consulta-geral" name="finalidade"
-                          value="consulta-geral" required>
-                        Consulta Geral
-                    </label>
-                    <label for="finalidade-pergunta-reserva">
-                        <input type="radio" id="finalidade-pergunta-reserva" name="finalidade"
-                          value="pergunta-reserva">
-                        Pergunta sobre Reserva
-                    </label>
-                    <label for="finalidade-orcamento">
-                        <input type="radio" id="finalidade-orcamento" name="finalidade"
-                          value="orcamento">
-                        Orçamento
-                    </label>
-                </fieldset>
-
-                <label for="mensagem">Mensagem</label>
-                <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
-
-                <label class="newsletter-label" for="newsletter">
-                    <input type="checkbox" id="newsletter" name="newsletter" value="sim">
-                    Quero receber a newsletter mensal
-                </label>
-
-                <button type="submit">Enviar mensagem</button>
-            </form>
-        </section>
     </main>
     <footer>
         <p>
